@@ -16,10 +16,10 @@ excel file structure for kgeo determination :
 nb i0 : number of different incident light use for kgeo determination
 
 how to use kgeo determination : 
-# excel_file = 'path.xlsx'
-# data = import_data(excel_file)
-# res = kgeo_determination(data, nbi0)
-# res.to_excel('res.xlsx')
+excel_file = 'path.xlsx'
+data = import_data(excel_file)
+res = kgeo_determination(data, nbi0)
+res.to_excel('res.xlsx')
 
 expected return of the program : 
 results : pd.DataFrame
@@ -42,18 +42,18 @@ excel file structure of spectral irradiance data for ka determination :
 
 excel file structure of kgeo data for ka determination : 
 Expected file structure:
-            
+
             -First column: wavelength (nm)
             -Second column: kgeo associated with the wavelength (m-1)
             -third column: lower bound of the 95% confidence interval of kgeo associated with the wavelength (m-1)
             -fourth column: upper bound of the 95% confidence interval of kgeo associated with the wavelength (m-1)
 
 how to use ka determination :
-# excel_file_kgeo = 'H:/Travail thèse/CSI/article/toute les data/kgeo spectral.xlsx'
-# excel_file_attenuation_data = 'H:/Travail thèse/CSI/article/toute les data/all raw data nies 227.xlsx'
-# data_kgeo = import_kgeo(excel_file_kgeo)
-# data_attenuation =import_data(excel_file_attenuation_data)
-# results, R2_glob = ka_determination (data_attenuation, data_kgeo)
+excel_file_kgeo = 'H:/Travail thèse/CSI/article/toute les data/kgeo spectral.xlsx'
+excel_file_attenuation_data = 'H:/Travail thèse/CSI/article/toute les data/all raw data nies 227.xlsx'
+data_kgeo = import_kgeo(excel_file_kgeo)
+data_attenuation =import_data(excel_file_attenuation_data)
+results, R2_glob = ka_determination (data_attenuation, data_kgeo)
 
 expected return of the program :
 results : pd.DataFrame
