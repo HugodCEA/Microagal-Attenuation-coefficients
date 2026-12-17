@@ -13,10 +13,12 @@ excel file structure for kgeo determination :
             - Subsequent rows: spectral irradiance at each
             wavelength (µW/cm²/nm).
 
+nb i0 : number of different incident light use for kgeo determination
+
 how to use kgeo determination : 
 # excel_file = 'path.xlsx'
 # data = import_data(excel_file)
-# res = kgeo_determination(data, 8)
+# res = kgeo_determination(data, nbi0)
 # res.to_excel('res.xlsx')
 
 expected return of the program : 
